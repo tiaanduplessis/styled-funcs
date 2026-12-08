@@ -24,7 +24,7 @@
     "@stylistic/eslint-plugin": "5.10.0",
     "eslint": "10.11.0",
     "rollup": "4.63.5",
-    "terser": "5.51.2",
+    "terser": "5.51.3",
     "react": "16.14.0",
     "react-dom": "16.14.0",
     "styled-components": "4.4.1",
